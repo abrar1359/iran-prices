@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:00:46.763998+00:00",
+  "updated_at": "2026-12-03T07:15:27.278833+00:00",
   "keys": [
     "geram18",
     "geram24",
@@ -31,99 +31,99 @@
   "latest": {
     "crypto-bitcoin": {
       "label": "بیت‌کوین",
-      "price": 59409.42,
+      "price": 60027.35,
       "unit": "USD",
-      "change_pct": 0.68,
+      "change_pct": 0.92,
       "direction": "low",
-      "time": "۰۶:۴۳:۱۴"
+      "time": "۱۵:۵۷:۴۲"
     },
     "gc30": {
       "label": "شاخص بورس",
       "price": 9390582,
       "unit": "Index",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 2.38,
+      "direction": "high",
+      "time": "۱۳:۵۶:۱۶"
     },
     "geram18": {
       "label": "طلای ۱۸ عیار",
-      "price": 26350500,
+      "price": 26258100,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.74,
+      "direction": "high",
+      "time": "۱۶:۰۰:۳۶"
     },
     "geram24": {
       "label": "طلای ۲۴ عیار",
-      "price": 35133600,
+      "price": 35010500,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.74,
+      "direction": "high",
+      "time": "۱۶:۰۰:۳۶"
     },
     "nim": {
       "label": "نیم سکه",
-      "price": 140400000,
+      "price": 140280000,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.18,
+      "direction": "high",
+      "time": "۱۴:۲۵:۳۶"
     },
     "ons": {
       "label": "انس طلا",
-      "price": 3669.19,
+      "price": 3638.24,
       "unit": "USD",
-      "change_pct": 0.13,
+      "change_pct": 0.66,
       "direction": "high",
-      "time": "۰۶:۴۵:۰۸"
+      "time": "۱۵:۵۹:۰۳"
     },
     "price_aed": {
       "label": "درهم امارات",
-      "price": 81467,
+      "price": 81689,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.38,
+      "direction": "high",
+      "time": "۱۶:۰۰:۳۷"
     },
     "price_dollar_rl": {
       "label": "دلار آمریکا",
-      "price": 295000,
+      "price": 298800,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.28,
+      "direction": "high",
+      "time": "۱۵:۲۴:۵۲"
     },
     "price_eur": {
       "label": "یورو",
-      "price": 324360,
+      "price": 325900,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.25,
+      "direction": "high",
+      "time": "۱۶:۰۰:۳۷"
     },
     "price_try": {
       "label": "لیر ترکیه",
-      "price": 5880,
+      "price": 5900,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.2,
+      "direction": "high",
+      "time": "۱۵:۵۹:۵۷"
     },
     "rob": {
       "label": "ربع سکه",
-      "price": 76330000,
+      "price": 75990000,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.23,
+      "direction": "high",
+      "time": "۱۴:۲۵:۳۶"
     },
     "sekee": {
       "label": "سکه امامی",
-      "price": 265530000,
+      "price": 265265000,
       "unit": "Toman",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ آذر"
+      "change_pct": 1.47,
+      "direction": "high",
+      "time": "۱۶:۰۰:۳۸"
     }
   },
   "candles": {
@@ -300,8 +300,8 @@
         "ts": 1796281200,
         "o": 26350500,
         "h": 26350500,
-        "l": 26350500,
-        "c": 26350500
+        "l": 26258100,
+        "c": 26258100
       }
     ],
     "geram24": [
@@ -477,8 +477,8 @@
         "ts": 1796281200,
         "o": 35133600,
         "h": 35133600,
-        "l": 35133600,
-        "c": 35133600
+        "l": 35010500,
+        "c": 35010500
       }
     ],
     "nim": [
@@ -654,8 +654,8 @@
         "ts": 1796281200,
         "o": 140400000,
         "h": 140400000,
-        "l": 140400000,
-        "c": 140400000
+        "l": 140280000,
+        "c": 140280000
       }
     ],
     "ons": [
@@ -831,8 +831,8 @@
         "ts": 1796281200,
         "o": 3669.19,
         "h": 3669.19,
-        "l": 3669.19,
-        "c": 3669.19
+        "l": 3638.24,
+        "c": 3638.24
       }
     ],
     "price_aed": [
@@ -1007,9 +1007,9 @@
       {
         "ts": 1796281200,
         "o": 81467,
-        "h": 81467,
+        "h": 81689,
         "l": 81467,
-        "c": 81467
+        "c": 81689
       }
     ],
     "price_dollar_rl": [
@@ -1184,9 +1184,9 @@
       {
         "ts": 1796281200,
         "o": 295000,
-        "h": 295000,
+        "h": 298800,
         "l": 295000,
-        "c": 295000
+        "c": 298800
       }
     ],
     "price_eur": [
@@ -1361,9 +1361,9 @@
       {
         "ts": 1796281200,
         "o": 324360,
-        "h": 324360,
+        "h": 325900,
         "l": 324360,
-        "c": 324360
+        "c": 325900
       }
     ],
     "price_try": [
@@ -1538,9 +1538,9 @@
       {
         "ts": 1796281200,
         "o": 5880,
-        "h": 5880,
+        "h": 5900,
         "l": 5880,
-        "c": 5880
+        "c": 5900
       }
     ],
     "rob": [
@@ -1716,8 +1716,8 @@
         "ts": 1796281200,
         "o": 76330000,
         "h": 76330000,
-        "l": 76330000,
-        "c": 76330000
+        "l": 75990000,
+        "c": 75990000
       }
     ],
     "sekee": [
@@ -1893,8 +1893,8 @@
         "ts": 1796281200,
         "o": 265530000,
         "h": 265530000,
-        "l": 265530000,
-        "c": 265530000
+        "l": 265265000,
+        "c": 265265000
       }
     ],
     "bourse": [
@@ -2078,9 +2078,9 @@
       {
         "ts": 1796281200,
         "o": 59409.42,
-        "h": 59409.42,
+        "h": 60027.35,
         "l": 59409.42,
-        "c": 59409.42
+        "c": 60027.35
       }
     ],
     "gc30": [
