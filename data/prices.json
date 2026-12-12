@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:00:40.116724+00:00",
+  "updated_at": "2026-12-12T21:15:34.161398+00:00",
   "keys": [
     "geram18",
     "geram24",
@@ -31,11 +31,11 @@
   "latest": {
     "crypto-bitcoin": {
       "label": "بیت‌کوین",
-      "price": 47748.76,
+      "price": 47833.22,
       "unit": "USD",
-      "change_pct": 2.64,
+      "change_pct": 2.82,
       "direction": "high",
-      "time": "۲۱:۵۷:۴۲"
+      "time": "۲۱ آذر"
     },
     "gc30": {
       "label": "شاخص بورس",
@@ -43,7 +43,7 @@
       "unit": "Index",
       "change_pct": 0.12,
       "direction": "low",
-      "time": "۱۱:۴۶:۲۶"
+      "time": "۲۱ آذر"
     },
     "geram18": {
       "label": "طلای ۱۸ عیار",
@@ -51,7 +51,7 @@
       "unit": "Toman",
       "change_pct": 2.88,
       "direction": "low",
-      "time": "۱۹:۵۹:۵۲"
+      "time": "۲۱ آذر"
     },
     "geram24": {
       "label": "طلای ۲۴ عیار",
@@ -59,7 +59,7 @@
       "unit": "Toman",
       "change_pct": 2.88,
       "direction": "low",
-      "time": "۱۹:۵۹:۵۲"
+      "time": "۲۱ آذر"
     },
     "nim": {
       "label": "نیم سکه",
@@ -67,7 +67,7 @@
       "unit": "Toman",
       "change_pct": 0.9,
       "direction": "low",
-      "time": "۱۹:۱۹:۵۲"
+      "time": "۲۱ آذر"
     },
     "ons": {
       "label": "انس طلا",
@@ -75,7 +75,7 @@
       "unit": "USD",
       "change_pct": 0.12,
       "direction": "high",
-      "time": "۰۲:۰۶:۳۶"
+      "time": "۲۱ آذر"
     },
     "price_aed": {
       "label": "درهم امارات",
@@ -83,7 +83,7 @@
       "unit": "Toman",
       "change_pct": 1.14,
       "direction": "low",
-      "time": "۱۹:۵۹:۵۲"
+      "time": "۲۱ آذر"
     },
     "price_dollar_rl": {
       "label": "دلار آمریکا",
@@ -91,7 +91,7 @@
       "unit": "Toman",
       "change_pct": 1.13,
       "direction": "low",
-      "time": "۱۹:۵۹:۵۶"
+      "time": "۲۱ آذر"
     },
     "price_eur": {
       "label": "یورو",
@@ -99,7 +99,7 @@
       "unit": "Toman",
       "change_pct": 1.81,
       "direction": "low",
-      "time": "۱۹:۵۹:۵۲"
+      "time": "۲۱ آذر"
     },
     "price_try": {
       "label": "لیر ترکیه",
@@ -107,7 +107,7 @@
       "unit": "Toman",
       "change_pct": 1.23,
       "direction": "low",
-      "time": "۱۹:۵۹:۵۴"
+      "time": "۲۱ آذر"
     },
     "rob": {
       "label": "ربع سکه",
@@ -115,7 +115,7 @@
       "unit": "Toman",
       "change_pct": 2.16,
       "direction": "low",
-      "time": "۱۹:۳۸:۰۵"
+      "time": "۲۱ آذر"
     },
     "sekee": {
       "label": "سکه امامی",
@@ -123,7 +123,7 @@
       "unit": "Toman",
       "change_pct": 2.39,
       "direction": "low",
-      "time": "۱۹:۵۹:۵۷"
+      "time": "۲۱ آذر"
     }
   },
   "candles": {
@@ -2078,9 +2078,9 @@
       {
         "ts": 1797109200,
         "o": 47748.76,
-        "h": 47748.76,
+        "h": 47833.22,
         "l": 47748.76,
-        "c": 47748.76
+        "c": 47833.22
       }
     ],
     "gc30": [
