@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:30:41.691455+00:00",
+  "updated_at": "2027-01-02T03:45:30.691931+00:00",
   "keys": [
     "geram18",
     "geram24",
@@ -31,11 +31,11 @@
   "latest": {
     "crypto-bitcoin": {
       "label": "بیت‌کوین",
-      "price": 46747.3,
+      "price": 49525.98,
       "unit": "USD",
-      "change_pct": 4.74,
-      "direction": "low",
-      "time": "۰۴:۲۵:۴۹"
+      "change_pct": 0.44,
+      "direction": "high",
+      "time": "۱۶:۴۴:۱۵"
     },
     "gc30": {
       "label": "شاخص بورس",
@@ -73,9 +73,9 @@
       "label": "انس طلا",
       "price": 3578.5,
       "unit": "USD",
-      "change_pct": 0,
-      "direction": "",
-      "time": "۱۱ دی"
+      "change_pct": 0.02,
+      "direction": "high",
+      "time": "۰۱:۵۴:۲۱"
     },
     "price_aed": {
       "label": "درهم امارات",
@@ -2078,9 +2078,9 @@
       {
         "ts": 1798858800,
         "o": 47297.71,
-        "h": 47297.71,
+        "h": 49525.98,
         "l": 46747.3,
-        "c": 46747.3
+        "c": 49525.98
       }
     ],
     "gc30": [
